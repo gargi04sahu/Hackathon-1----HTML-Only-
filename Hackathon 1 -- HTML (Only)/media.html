@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML MEDIA - Full Content</title>
+</head>
+<body>
+
+<!-- Moving Header -->
+  <marquee behavior="alternate" scrollamount="6">
+    <font color="blue" size="6" face="Verdana">🎬 HTML Media</font>
+  </marquee>
+  <hr color="orange" size="4">
+
+ 
+
+  <hr color="orange" size="4">
+
+
+<center>
+<table border="1" cellpadding="15" width="90%">
+    <tr>
+        <td align="center" width="25%" bgcolor="lightblue">
+            <a href="index.html" style="text-decoration:none; color:black;">Home</a>
+        </td>
+       
+        <td align="center" width="25%" bgcolor="lightyellow">
+            <a href="nested_tables.html" style="text-decoration:none; color:black;">Nested Lists & Tables</a>
+        </td>
+        <td align="center" width="25%" bgcolor="lightcoral">
+            <a href="filepath.html" style="text-decoration:none; color:black;">HTML File Path</a>
+        </td>
+        <td align="center" width="25%" bgcolor="lightgreen">
+            <a href="forms.html" style="text-decoration:none; color:black;">HTML Forms</a>
+        </td>
+    </tr>
+</table>
+</center>
+<br>
+
+
+
+<!-- Block 1 -->
+<div bgcolor="#FFEBEE" style="padding:20px;margin:15px;width:90%;border-radius:10px;border:2px solid #B71C1C;">
+<h2 style="color:#B71C1C;">First Principle: The Web is More Than Text and Images</h2>
+<p>The fundamental truth is that a webpage should be able to deliver any kind of content, not just static text and pictures. For years, this was a major problem. To play a video or audio file, browsers had to rely on third-party plugins like Adobe Flash, QuickTime, or Silverlight. This was inefficient, insecure, and inconsistent across different computers.</p>
+
+<h3>The Core Problem</h3>
+<p>How can we embed video and audio into a webpage in a <b>standardized, native, and plugin-free</b> way? We need a universal system that works on every modern browser, from a desktop PC to a mobile phone, without requiring the user to install anything extra.</p>
+
+<h3>The Logical Solution: The HTML5 &lt;video&gt; and &lt;audio&gt; Tags</h3>
+<p>The solution was to create dedicated HTML tags whose sole purpose is to embed and control media.</p>
+</div>
+<!-- Block 2 -->
+<div bgcolor="#E8F5E9" style="padding:20px;margin:15px;width:90%;border-radius:10px;border:2px solid #2E7D32;">
+<h2 style="color:#2E7D32;">Part 1: The Basics - Getting a Video on the Page</h2>
+<p>The star of the show is the &lt;video&gt; tag. At its simplest, it just needs to know the source of the video file.</p>
+
+<pre style="background:#C8E6C9;padding:10px;border:1px solid #2E7D32;">
+&lt;!-- This is the most basic implementation --&gt;
+&lt;video src="my-awesome-video.mp4"&gt;&lt;/video&gt;
+</pre>
+
+<p><b>The Problem We Immediately Face:</b> If you put this on a page, you'll just see the first frame of the video as a static image. You can't play it, pause it, or change the volume.</p>
+
+<p><b>The Solution:</b> Add the <b>controls</b> attribute.</p>
+
+<pre style="background:#C8E6C9;padding:10px;border:1px solid #2E7D32;">
+&lt;video src="my-awesome-video.mp4" controls&gt;&lt;/video&gt;
+</pre>
+<center>
+    <video width="400" height="250" controls>
+  <source src="images/28.mp4" type="video/mp4">
+</video>
+</center>
+
+</div>
+
+<!-- Block 3 -->
+<div bgcolor="#E3F2FD" style="padding:20px;margin:15px;width:90%;border-radius:10px;border:2px solid #1565C0;">
+<h2 style="color:#1565C0;">Part 2: Intermediate - Gaining More Control with Attributes</h2>
+
+<ul align="left">
+<li><b>width and height</b>
+<pre style="background:#BBDEFB;padding:10px;border:1px solid #1565C0;">
+&lt;video src="video.mp4" width="640" height="360" controls&gt;&lt;/video&gt;
+</pre></li>
+
+<li><b>autoplay</b> (use with muted for modern browsers)
+<pre style="background:#BBDEFB;padding:10px;border:1px solid:#1565C0;">
+&lt;video src="video.mp4" autoplay muted controls&gt;&lt;/video&gt;
+</pre>
+<center>
+    <video width="400" height="250" autoplay muted controls>
+  <source src="images/28.mp4" type="video/mp4">
+</video>
+</center>
+</li>
+
+<li><b>loop</b>: Automatically restarts.</li>
+<li><b>poster</b>: Thumbnail image.
+<pre style="background:#BBDEFB;padding:10px;border:1px solid #1565C0;">
+&lt;video src="video.mp4" poster="images/video-thumbnail.jpg" controls&gt;&lt;/video&gt;
+</pre>
+<center>
+    <video width="400" height="250" poster="images/29.jpg" controls>
+  <source src="images/28.mp4" type="video/mp4">
+</video>
+</center></li>
+</ul>
+</div>
+
+<!-- Block 4 -->
+<div bgcolor="#FFF3E0" style="padding:20px;margin:15px;width:90%;border-radius:10px;border:2px solid #EF6C00;">
+<h2 style="color:#EF6C00;">Part 3: The &lt;audio&gt; Tag</h2>
+<p>The &lt;audio&gt; tag works like &lt;video&gt; but without visuals.</p>
+
+<pre style="background:#FFE0B2;padding:10px;border:1px solid #EF6C00;">
+&lt;p&gt;Listen to our theme song:&lt;/p&gt;
+&lt;audio src="audio/theme-song.mp3" controls&gt;&lt;/audio&gt;
+</pre>
+<center>
+    <audio src="images/30.mp3" controls></audio>
+</center>
+</div>
+
+<!-- Block 5 -->
+<div bgcolor="#F3E5F5" style="padding:20px;margin:15px;width:90%;border-radius:10px;border:2px solid #8E24AA;">
+<h2 style="color:#8E24AA;">Part 4: Advanced & Professional - Solving Real-World Problems</h2>
+
+<h3>Problem #1: Different video formats</h3>
+<pre style="background:#E1BEE7;padding:10px;border:1px solid #8E24AA;">
+&lt;video controls poster="images/thumbnail.jpg"&gt;
+  &lt;source src="videos/my-video.webm" type="video/webm"&gt;
+  &lt;source src="videos/my-video.mp4" type="video/mp4"&gt;
+  Sorry, your browser doesn't support embedded videos.
+&lt;/video&gt;
+</pre>
+
+<h3>Problem #2: Accessibility with &lt;track&gt;</h3>
+<pre style="background:#E1BEE7;padding:10px;border:1px solid #8E24AA;">
+&lt;video controls&gt;
+  &lt;source src="video.webm" type="video/webm"&gt;
+  &lt;source src="video.mp4" type="video/mp4"&gt;
+
+  &lt;track src="captions_en.vtt" kind="captions" srclang="en" label="English"&gt;
+  &lt;track src="subtitles_es.vtt" kind="subtitles" srclang="es" label="Español"&gt;
+&lt;/video&gt;
+</pre>
+</div>
+
+<!-- Block 6 -->
+<div bgcolor="#E0F7FA" style="padding:20px;margin:15px;width:90%;border-radius:10px;border:2px solid #006064;">
+<h2 style="color:#006064;">The Robust &lt;source&gt; Method</h2>
+<pre style="background:#B2EBF2;padding:10px;border:1px solid #006064;">
+&lt;video width="320" height="240" controls&gt;
+  &lt;source src="movie.mp4" type="video/mp4"&gt;
+  &lt;source src="movie.ogg" type="video/ogg"&gt;
+  Your browser does not support the video tag.
+&lt;/video&gt;
+</pre>
+
+<p><b>Logic:</b> Browser tries mp4 → if not, tries ogg → else shows fallback text.</p>
+</div>
+
+<!-- Block 7 -->
+<div bgcolor="#FFFDE7" style="padding:20px;margin:15px;width:90%;border-radius:10px;border:2px solid #F9A825;">
+<h2 style="color:#F9A825;">Example 2: Simple src Method</h2>
+<pre style="background:#FFF9C4;padding:10px;border:1px solid #F9A825;">
+&lt;video src="a.mp4" controls&gt;&lt;/video&gt;
+</pre>
+<p>Simple but no fallback if browser doesn’t support MP4.</p>
+</div>
+
+<!-- Block 8 -->
+<div bgcolor="#E8F5E9" style="padding:20px;margin:15px;width:90%;border-radius:10px;border:2px solid #388E3C;">
+<h2 style="color:#388E3C;">Comparison Table</h2>
+<table border="1" cellpadding="8" cellspacing="0" bgcolor="#fff" width="100%">
+<tr bgcolor="#C8E6C9"><th>Feature</th><th>Example 1 (&lt;source&gt;)</th><th>Example 2 (src)</th></tr>
+<tr><td>Browser Compatibility</td><td>Excellent</td><td>Good, not guaranteed</td></tr>
+<tr><td>Flexibility</td><td>High</td><td>Low</td></tr>
+<tr><td>Simplicity</td><td>Complex</td><td>Simple</td></tr>
+<tr><td>Fallback</td><td>Yes</td><td>No</td></tr>
+<tr><td>Best Use</td><td>Public websites</td><td>Quick tests</td></tr>
+</table>
+</div>
+
+<!-- Block 9 -->
+<div bgcolor="#FFF3E0" style="padding:20px;margin:15px;width:90%;border-radius:10px;border:2px solid #FB8C00;">
+<h2 style="color:#FB8C00;">HTML Symbol Entities</h2>
+
+<h3>Using &amp;copy; (Entity Name)</h3>
+<pre style="background:#FFE0B2;padding:10px;border:1px solid #FB8C00;">
+&lt;footer&gt;
+    &lt;p&gt;Copyright &amp;copy; 2024 My Awesome Website. All Rights Reserved.&lt;/p&gt;
+&lt;/footer&gt;
+</pre>
+
+<h3>Using &#169; (Entity Number)</h3>
+<pre style="background:#FFE0B2;padding:10px;border:1px solid #FB8C00;">
+&lt;footer&gt;
+    &lt;p&gt;Copyright &#169; 2024 My Awesome Website. All Rights Reserved.&lt;/p&gt;
+&lt;/footer&gt;
+</pre>
+
+<h3>Other Common Symbols</h3>
+<table border="1" cellpadding="6" cellspacing="0" width="100%">
+<tr bgcolor="#FFE0B2"><th>Symbol</th><th>Description</th><th>Entity Name</th><th>Entity Number</th></tr>
+<tr><td>©</td><td>Copyright</td><td>&amp;copy;</td><td>&#169;</td></tr>
+<tr><td>®</td><td>Registered Trademark</td><td>&amp;reg;</td><td>&#174;</td></tr>
+<tr><td>™</td><td>Trademark</td><td>&amp;trade;</td><td>&#8482;</td></tr>
+<tr><td>&lt;</td><td>Less-than</td><td>&amp;lt;</td><td>&#60;</td></tr>
+<tr><td>&gt;</td><td>Greater-than</td><td>&amp;gt;</td><td>&#62;</td></tr>
+<tr><td>&amp;</td><td>Ampersand</td><td>&amp;amp;</td><td>&#38;</td></tr>
+<tr><td>"</td><td>Double Quote</td><td>&amp;quot;</td><td>&#34;</td></tr>
+<tr><td>€</td><td>Euro</td><td>&amp;euro;</td><td>&#8364;</td></tr>
+</table>
+</div>
+
+</center>
+
+<!-- Footer Navigation -->
+  <hr color="orange" size="4">
+  <center>
+    <p>
+      <a href="forms.html"><font color="blue" size="4">⬅ Previous</font></a> | 
+      
+    </p>
+    <p><font color="darkred" size="3">© 2025 Gargi Sahu | Made with ❤️ using only HTML</font></p>
+  </center>
+
+
+
+</body>
+</html>

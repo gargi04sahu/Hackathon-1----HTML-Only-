@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Filepath - File Path System</title>
+</head>
+<body bgcolor="#f8f9fb">
+
+
+<!-- Moving Header -->
+  <marquee behavior="alternate" scrollamount="6">
+    <font color="blue" size="6" face="Verdana">📂 HTML File Path System</font>
+  </marquee>
+  <hr color="orange" size="4">
+
+ 
+
+  <hr color="orange" size="4">
+
+
+<!-- Navbar -->
+<center>
+  <table border="2" cellpadding="8" cellspacing="0" bgcolor="lightgray" width="95%">
+    <tr align="center">
+      <td><a href="index.html">Home</a></td>
+      <td><a href="htmlbasics.html">HTML Basics</a></td>
+      <td><a href="nested_tables.html">Nested Lists & Tables</a></td>
+      <td><a href="forms.html">HTML Forms</a></td>
+    </tr>
+  </table>
+</center>
+<br>
+
+<!-- MAIN GRID: Outer big table that contains blocks as rows (visible grid) -->
+<center>
+  <table border="2" cellpadding="0" cellspacing="0" width="90%" bgcolor="#ffffff">
+    <!-- Row 1: Title Block -->
+    <tr>
+      <td bgcolor="#fff7e6" align="center" valign="top" style="padding:18px;">
+        <h1><font color="#3a3a3a">📁 File Path System</font></h1>
+        <p style="line-height:1.5; margin:0; font-size:16px; color:#222;" align="justify">
+          This page explains file paths, relative vs absolute addressing, boilerplate HTML, and multipage site structure.
+        </p>
+      </td>
+    </tr>
+
+    <!-- Row 2: Fundamental Truth & Core Problem (split into two cells inside a nested table to show grid) -->
+    <tr>
+      <td>
+        <table border="2" cellpadding="10" cellspacing="0" width="100%">
+          <tr>
+            <td width="50%" bgcolor="#fff2cc" valign="top" style="line-height:1.5;">
+              <h2 align="center"><font color="#6b4a00">Step 1 — The First Principle</font></h2>
+              <p align="justify" style="margin:0;">
+                <b>Fundamental truth:</b> A website is not a single file. It is a collection of files (HTML, CSS, JS, images, fonts) organized into folders. These files must be addressed precisely so the browser can find them.
+              </p>
+            </td>
+            <td width="50%" bgcolor="#e8f7e8" valign="top" style="line-height:1.5;">
+              <h2 align="center"><font color="#0a6b0a">Step 2 — The Core Problem</font></h2>
+              <p align="justify" style="margin:0;">
+                If <code>index.html</code> needs <code>logo.png</code>, how does the browser find it? The answer is a <b>file path</b> — an exact address telling the browser where the file lives.
+              </p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- Row 3: Relative Paths block (full-width block) -->
+    <tr>
+      <td bgcolor="#f0fff0" style="padding:14px;">
+        <h2 align="center"><font color="#0a5a0a">A) Relative File Paths</font></h2>
+        <table border="2" cellpadding="10" cellspacing="0" width="100%">
+          <tr>
+            <td style="line-height:1.5;" align="justify">
+              <p><b>Definition:</b> A relative path tells the browser where a file is located relative to the current file's location. This is the most important for your projects — use it for your own images, scripts, and pages.</p>
+
+              <p><b>Project example structure:</b></p>
+              
+        <center> <img src="images/18.png" alt="Description of image" width="400" height="250"></center>
+              <p><b>Scenarios & Syntax:</b></p>
+              <table border="1" cellpadding="6" cellspacing="0" width="100%">
+                <tr bgcolor="#fff8d9">
+                  <th width="35%">Scenario</th>
+                  <th>Syntax (inside the current file)</th>
+                </tr>
+                <tr>
+                  <td>Same folder (index.html → about.html)</td>
+                  <td><code>&lt;a href="about.html"&gt;About Us&lt;/a&gt;</code></td>
+                </tr>
+                <tr>
+                  <td>Sub-folder (index.html → images/logo.png)</td>
+                  <td><code>&lt;img src="images/logo.png" alt="logo"&gt;</code></td>
+                </tr>
+                <tr>
+                  <td>Parent folder (pages/contact.html → images/logo.png)</td>
+                  <td><code>&lt;img src="../images/logo.png" alt="logo"&gt;</code></td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- Row 4: Absolute Paths block -->
+    <tr>
+      <td bgcolor="#fff0f0" style="padding:14px;">
+        <h2 align="center"><font color="#8a1a1a">B) Absolute File Paths</font></h2>
+        <table border="2" cellpadding="10" cellspacing="0" width="100%">
+          <tr>
+            <td style="line-height:1.5;" align="justify">
+              <p><b>Definition:</b> An absolute path is a full URL (starts with <code>http://</code> or <code>https://</code>) and points to resources on other sites. Use it only for external resources.</p>
+
+              <p><b>Examples:</b></p>
+              <pre style="margin:0;">
+&lt;a href="https://www.google.com"&gt;Search on Google&lt;/a&gt;
+&lt;img src="https://upload.wikimedia.org/.../Html5_logo.svg" alt="HTML5 logo"&gt;
+              </pre>
+ <center> <img src="images/20.png" alt="Description of image" width="700" height="200"></center>
+              <p><b>Important:</b> Don't use full local machine paths (like <code>C:\Users\Name\...logo.png</code>) — browsers cannot access your local file system on other machines; use relative paths for your own files.</p>
+             <center> <img src="images/19.webp" alt="Description of image" width="400" height="250"></center>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- Row 5: OS Path Differences (grid with visible table) -->
+    <tr>
+      <td bgcolor="#eef6ff" style="padding:14px;">
+        <h2 align="center"><font color="#114e8b">Windows vs macOS / Linux Paths</font></h2>
+
+        <!-- Inner grid table -->
+        <table border="2" cellpadding="8" cellspacing="0" width="100%">
+          <tr bgcolor="#d6eaff" align="center">
+            <th>Feature</th>
+            <th>Windows</th>
+            <th>macOS / Linux</th>
+          </tr>
+          <tr>
+            <td>Starting point (root)</td>
+            <td><code>C:\</code></td>
+            <td><code>/</code></td>
+          </tr>
+          <tr>
+            <td>Directory separator</td>
+            <td><code>\</code> (backslash)</td>
+            <td><code>/</code> (forward slash)</td>
+          </tr>
+          <tr>
+            <td>Example absolute path</td>
+            <td><code>C:\Users\JohnDoe\Documents\file.txt</code></td>
+            <td><code>/Users/johndoe/Documents/file.txt</code></td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- Row 6: Boilerplate -->
+    <tr>
+      <td bgcolor="#fffbe6" style="padding:14px;">
+        <h2 align="center"><font color="#7a5a00">HTML Boilerplate</font></h2>
+        <table border="2" cellpadding="10" cellspacing="0" width="100%">
+          <tr>
+            <td style="line-height:1.5;" align="justify">
+              <p>The standard starting template for any HTML file (always first lines):</p>
+              <pre style="margin:0;">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Document&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  ...
+&lt;/body&gt;
+&lt;/html&gt;
+              </pre>
+              <center> <img src="images/21.jpg" alt="Description of image" width="400" height="250"></center>
+              <p><b>Why it matters:</b> Doctype → standards mode, lang → accessibility/SEO, charset → correct characters, viewport → mobile friendly, title → tab/SEO.</p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- Row 7: Multipage + Containers (div, id, class, span) -->
+    <tr>
+      <td bgcolor="#f0fff6" style="padding:14px;">
+        <h2 align="center"><font color="#0a6b3a">Multipage Sites & Containers</font></h2>
+        <table border="2" cellpadding="10" cellspacing="0" width="100%">
+          <tr>
+            <td style="line-height:1.5;" align="justify">
+              <p><b>Multipage sites:</b> Keep a consistent header/footer across files and link them via &lt;a&gt; tags so the site feels cohesive.</p>
+
+              <p><b>The &lt;div&gt;:</b> A generic box used to group elements. Example:</p>
+              <pre style="margin:0;">
+&lt;div class="profile-card"&gt;
+  &lt;img src="avatar.png"&gt;
+  &lt;h2&gt;Arjun Kumar&lt;/h2&gt;
+  &lt;p&gt;Loves to code.&lt;/p&gt;
+&lt;/div&gt;
+              </pre>
+
+              <p><b>class vs id:</b> <code>id</code> is unique per page; <code>class</code> is reusable for many elements. Example:</p>
+              <pre style="margin:0;">
+&lt;div id="main-header"&gt;...&lt;/div&gt;
+&lt;div class="profile-card"&gt;...&lt;/div&gt;
+              </pre>
+
+              <p><b>&lt;span&gt;:</b> Inline container to highlight a word without breaking the line:</p>
+              <pre style="margin:0;">
+&lt;p&gt;This is very &lt;span class="highlight"&gt;important&lt;/span&gt; text.&lt;/p&gt;
+              </pre>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- Row 8: Summary Grid -->
+    <tr>
+      <td bgcolor="#fffaf0" style="padding:14px;">
+        <h2 align="center"><font color="#5a4500">Summary / Rules of Thumb</font></h2>
+
+        <table border="2" cellpadding="10" cellspacing="0" width="100%">
+          <tr bgcolor="#fff4d9">
+            <th width="50%">For your own files</th>
+            <th width="50%">For external files</th>
+          </tr>
+          <tr>
+            <td align="justify" style="line-height:1.5;">
+              <ul>
+                <li><b>Always use relative paths</b> (filename.html, folder/filename, ../file).</li>
+                <li>Keep your project structure logical and consistent.</li>
+              </ul>
+            </td>
+            <td align="justify" style="line-height:1.5;">
+              <ul>
+                <li><b>Use absolute paths</b> only for resources on other websites (starts with https://).</li>
+                <li>Never use local machine absolute paths (like C:\... ) in deployed sites.</li>
+              </ul>
+            </td>
+          </tr>
+        </table>
+
+      </td>
+    </tr>
+
+  </table>
+</center>
+<br>
+
+<!-- Footer Navigation -->
+  <hr color="orange" size="4">
+  <center>
+    <p>
+      <a href="nested_tables.html"><font color="blue" size="4">⬅ Previous</font></a> | 
+      <a href="forms.html"><font color="green" size="4">Next ➡</font></a>
+    </p>
+    <p><font color="darkred" size="3">© 2025 Gargi Sahu | Made with ❤️ using only HTML</font></p>
+  </center>
+
+
+</body>
+</html>

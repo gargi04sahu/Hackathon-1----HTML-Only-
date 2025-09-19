@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HTML Forms</title>
+</head>
+<body bgcolor="white" text="black">
+
+
+<!-- Moving Header -->
+  <marquee behavior="alternate" scrollamount="6">
+    <font color="blue" size="6" face="Verdana">📝 Forms in HTML</font>
+  </marquee>
+  <hr color="orange" size="4">
+
+ 
+
+  <hr color="orange" size="4">
+
+  <!-- Navbar -->
+  <center>
+    <table border="1" cellpadding="10" bgcolor="lightgrey" width="90%">
+      <tr align="center">
+        <td><a href="index.html">Home</a></td>
+        <td><a href="htmlbasics.html">HTML Basics</a></td>
+        <td><a href="nested_tables.html">Nested Lists & Tables</a></td>
+        <td><a href="filepath.html">File Paths</a></td>
+        <td><a href="media.html">HTML Media</a></td>
+      </tr>
+    </table>
+  </center>
+  <br>
+
+  <!-- Block 1: Introduction -->
+  <center>
+  <table border="1" cellpadding="15" bgcolor="lightcyan" width="90%">
+    <tr>
+      <td align="justify">
+        <h2><font color="darkblue">HTML Forms</font></h2>
+        <p>
+          Forms are the backbone of user interaction on the web. 
+          They allow users to enter information such as login credentials, feedback, search queries, or orders. 
+          The form then sends this data to a server for processing.
+        </p>
+        <p>
+          Without forms, interactive web applications like shopping carts, signup pages, or search engines would not exist. 
+          HTML provides a rich set of tags and attributes to make form building flexible and powerful.
+        </p>
+        <center> <img src="images/22.jpg" alt="Description of image" width="400" height="250"></center>
+      </td>
+    </tr>
+  </table>
+  </center>
+  <br>
+
+  <!-- Block 2: The <form> Tag -->
+  <center>
+  <table border="1" cellpadding="15" bgcolor="lightpink" width="90%">
+    <tr>
+      <td align="justify">
+        <h3><font color="red">The &lt;form&gt; Tag</font></h3>
+        <p>
+          A form begins with the <b>&lt;form&gt;</b> element. It acts as a container for all input fields. 
+          The most important attributes are:
+        </p>
+        <ul>
+          <li><b>action:</b> The URL or file where the form data will be submitted.</li>
+          <li><b>method:</b> Defines how the data is sent: <b>GET</b> (data visible in URL) or <b>POST</b> (hidden, safer for sensitive data).</li>
+        </ul>
+        <center> <img src="images/23.png" alt="Description of image" width="400" height="250"></center>
+        <p>
+          Tip: Always choose <b>POST</b> for sensitive data like passwords.
+        </p>
+      </td>
+    </tr>
+  </table>
+  </center>
+  <br>
+
+  <!-- Block 3: Input & Label -->
+  <center>
+  <table border="1" cellpadding="15" bgcolor="lightyellow" width="90%">
+    <tr>
+      <td align="justify">
+        <h3><font color="green">Input &amp; Label</font></h3>
+        <p>
+          The <b>&lt;input&gt;</b> tag is the most versatile element in forms. 
+          It can be used for text boxes, passwords, checkboxes, radios, numbers, and more. 
+          Pairing inputs with <b>&lt;label&gt;</b> improves accessibility and usability.
+        </p>
+        <center> <img src="images/24.png" alt="Description of image" width="600" height="250"></center>
+        <p>
+          The <b>for</b> attribute in &lt;label&gt; connects it to the input’s <b>id</b>, 
+          allowing users to click the label to focus the input.
+        </p>
+      </td>
+    </tr>
+  </table>
+  </center>
+  <br>
+
+  <!-- Block 4: Radio & Checkbox -->
+  <center>
+  <table border="1" cellpadding="15" bgcolor="lightgreen" width="90%">
+    <tr>
+      <td align="justify">
+        <h3><font color="purple">Radio Buttons &amp; Checkboxes</font></h3>
+        <p>
+          Radio buttons are used when the user must select exactly one option from a group.  
+          Checkboxes are used when multiple selections are allowed.
+        </p>
+        <pre>
+&lt;p&gt;Choose your gender:&lt;/p&gt;
+&lt;input type="radio" name="gender" value="male"&gt; Male
+&lt;input type="radio" name="gender" value="female"&gt; Female
+
+&lt;p&gt;Select hobbies:&lt;/p&gt;
+&lt;input type="checkbox" name="hobby" value="reading"&gt; Reading
+&lt;input type="checkbox" name="hobby" value="travel"&gt; Travel
+        </pre>
+        <center> <img src="images/25.png" alt="Description of image" width="400" height="250"></center>
+        <p>
+          Note: All radio buttons sharing the same <b>name</b> attribute become part of one group.
+        </p>
+      </td>
+    </tr>
+  </table>
+  </center>
+  <br>
+
+  <!-- Block 5: Textarea & Select -->
+  <center>
+  <table border="1" cellpadding="15" bgcolor="orange" width="90%">
+    <tr>
+      <td align="justify">
+        <h3><font color="brown">Textarea &amp; Dropdown (Select)</font></h3>
+        <p>
+          Use <b>&lt;textarea&gt;</b> for multi-line input, such as comments or feedback.  
+          Dropdowns are built using <b>&lt;select&gt;</b> with multiple &lt;option&gt; tags.
+        </p>
+        <pre>
+&lt;label for="msg"&gt;Message:&lt;/label&gt;
+&lt;textarea id="msg" name="message" rows="4" cols="30"&gt;&lt;/textarea&gt;<br>
+<center> <img src="images/27.gif" alt="Description of image" width="400" height="250"></center>
+&lt;label for="country"&gt;Country:&lt;/label&gt;
+&lt;select id="country" name="country"&gt;
+   &lt;option value="india"&gt;India&lt;/option&gt;
+   &lt;option value="usa"&gt;USA&lt;/option&gt;
+   &lt;option value="uk"&gt;UK&lt;/option&gt;
+&lt;/select&gt;
+        </pre>
+<center> <img src="images/26.gif" alt="Description of image" width="400" height="250"></center>
+      </td>
+    </tr>
+  </table>
+  </center>
+  <br>
+
+  <!-- Block 6: Specialized Inputs -->
+  <center>
+  <table border="1" cellpadding="15" bgcolor="lightgrey" width="90%">
+    <tr>
+      <td align="justify">
+        <h3><font color="darkred">Specialized Input Types</font></h3>
+        <p>
+          HTML5 introduced many new input types to improve user experience:
+        </p>
+        <ul>
+          <li><b>&lt;input type="email"&gt;</b> → Validates proper email format.</li>
+          <li><b>&lt;input type="number"&gt;</b> → Accepts only numeric input.</li>
+          <li><b>&lt;input type="date"&gt;</b> → Provides a date picker.</li>
+          <li><b>&lt;input type="password"&gt;</b> → Hides typed characters.</li>
+          <li><b>&lt;input type="color"&gt;</b> → Opens a color picker.</li>
+        </ul>
+        <p>
+          These built-in types reduce the need for extra JavaScript validation.
+        </p>
+      </td>
+    </tr>
+  </table>
+  </center>
+  <br>
+
+  <!-- Block 7: Best Practices -->
+  <center>
+  <table border="1" cellpadding="15" bgcolor="lightgoldenrodyellow" width="90%">
+    <tr>
+      <td align="justify">
+        <h3><font color="darkgreen">Best Practices</font></h3>
+        <ul>
+          <li>Always use <b>labels</b> for accessibility.</li>
+          <li>Use <b>placeholder</b> text to hint the expected input.</li>
+          <li>Validate inputs using both <b>HTML5 attributes</b> and <b>server-side code</b>.</li>
+          <li>Group related fields using <b>&lt;fieldset&gt;</b> and <b>&lt;legend&gt;</b>.</li>
+          <li>Keep forms simple; too many fields discourage users.</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+  </center>
+  <br>
+
+  <!-- Block 8: Complete Example -->
+  <center>
+  <table border="1" cellpadding="15" bgcolor="lightblue" width="90%">
+    <tr>
+      <td align="justify">
+        <h3><font color="blue">Complete Form Example</font></h3>
+        <pre>
+&lt;form action="submit.php" method="post"&gt;
+
+   &lt;label for="fname"&gt;First Name:&lt;/label&gt;
+   &lt;input type="text" id="fname" name="fname" placeholder="Enter name"&gt;&lt;br&gt;&lt;br&gt;
+
+   &lt;label for="email"&gt;Email:&lt;/label&gt;
+   &lt;input type="email" id="email" name="email"&gt;&lt;br&gt;&lt;br&gt;
+
+   Gender:
+   &lt;input type="radio" name="gender" value="M"&gt; Male
+   &lt;input type="radio" name="gender" value="F"&gt; Female&lt;br&gt;&lt;br&gt;
+
+   Hobbies:
+   &lt;input type="checkbox" name="hobby" value="cricket"&gt; Cricket
+   &lt;input type="checkbox" name="hobby" value="music"&gt; Music&lt;br&gt;&lt;br&gt;
+
+   &lt;label for="country"&gt;Country:&lt;/label&gt;
+   &lt;select id="country" name="country"&gt;
+      &lt;option value="india"&gt;India&lt;/option&gt;
+      &lt;option value="usa"&gt;USA&lt;/option&gt;
+   &lt;/select&gt;&lt;br&gt;&lt;br&gt;
+
+   &lt;label for="msg"&gt;Message:&lt;/label&gt;
+   &lt;textarea id="msg" name="message"&gt;&lt;/textarea&gt;&lt;br&gt;&lt;br&gt;
+
+   &lt;input type="submit" value="Submit"&gt;
+
+&lt;/form&gt;
+        </pre>
+      </td>
+    </tr>
+  </table>
+  </center>
+  <br>
+
+  <!-- Block 9: Key Insights -->
+  <center>
+  <table border="1" cellpadding="15" bgcolor="lavender" width="90%">
+    <tr>
+      <td align="justify">
+        <h3><font color="darkmagenta">Key Insights</font></h3>
+        <ul>
+          <li>Forms are essential for collecting user data.</li>
+          <li>&lt;form&gt; is the container, while &lt;input&gt;, &lt;textarea&gt;, and &lt;select&gt; are elements.</li>
+          <li>Radio buttons → one choice; checkboxes → multiple choices.</li>
+          <li>Use HTML5 input types (email, number, date, etc.) for built-in validation.</li>
+          <li>Always validate on the server side as well for security.</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+  </center>
+
+<!-- Footer Navigation -->
+  <hr color="orange" size="4">
+  <center>
+    <p>
+      <a href="filepath.html"><font color="blue" size="4">⬅ Previous</font></a> | 
+      <a href="media.html"><font color="green" size="4">Next ➡</font></a>
+    </p>
+    <p><font color="darkred" size="3">© 2025 Gargi Sahu | Made with ❤️ using only HTML</font></p>
+  </center>
+
+
+</body>
+</html>

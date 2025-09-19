@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Nested Lists & Tables</title>
+</head>
+<body bgcolor="lightgrey">
+
+<!-- Moving Header -->
+  <marquee behavior="alternate" scrollamount="6">
+    <font color="blue" size="6" face="Verdana">📋 HTML Nested Lists & HTML Tables 📊</font>
+  </marquee>
+  <hr color="red" size="4">
+
+ 
+
+  <hr color="red" size="4">
+
+
+  <!-- Navbar -->
+<center>
+<table border="1" cellpadding="15" width="90%">
+    <tr>
+        <td align="center" width="20%" bgcolor="lightblue">
+            <a href="index.html" style="text-decoration:none; color:black;">Home</a>
+        </td>
+        <td align="center" width="20%" bgcolor="lightgreen">
+            <a href="networking.html" style="text-decoration:none; color:black;">Networking</a>
+        </td>
+        <td align="center" width="20%" bgcolor="lightyellow">
+            <a href="filepath.html" style="text-decoration:none; color:black;">HTML File Path</a>
+        </td>
+        <td align="center" width="20%" bgcolor="lightcoral">
+            <a href="forms.html" style="text-decoration:none; color:black;">HTML Forms</a>
+        </td>
+        <td align="center" width="20%" bgcolor="lightblue">
+            <a href="media.html" style="text-decoration:none; color:black;">HTML Media</a>
+        </td>
+    </tr>
+</table>
+</center>
+<br>
+
+  <!-- Block 1: Nested Lists -->
+  <center>
+    <table border="1" cellpadding="15" bgcolor="lightblue" width="90%">
+      <tr>
+        <td>
+          <h2 align="center"><font color="darkblue">📌 Nested Lists</font></h2>
+          <font size="4" style="line-height:1.5;">
+          <p align="justify">
+            <b>Definition:</b> A nested list is a list inside another list to show hierarchy.
+          </p>
+          <p align="justify">
+            <b>Types:</b>
+            <ul>
+              <li><b>Ordered (&lt;ol&gt;):</b> Numbered list (1, 2, 3…)</li>
+              <li><b>Unordered (&lt;ul&gt;):</b> Bulleted list.</li>
+              <li><b>Mixing Lists:</b> Nest unordered lists inside ordered lists and vice versa.</li>
+              <li><b>Multi-Level Nesting:</b> Supports multiple levels, like nested loops in programming.</li>
+              <li><b>Semantic Headings:</b> Use &lt;h1&gt;, &lt;h2&gt; to maintain hierarchy & accessibility.</li>
+            </ul>
+          </p>
+          <h3 align="center">✅ Example of Nested List</h3>
+          <center> <img src="images/15.avif" alt="Description of image" width="400" height="250"></center>
+          </font>
+        </td>
+      </tr>
+    </table>
+  </center>
+  <br>
+
+  <!-- Block 2: HTML Tables -->
+  <center>
+    <table border="1" cellpadding="15" bgcolor="lightgreen" width="90%">
+      <tr>
+        <td>
+          <h2 align="center"><font color="darkgreen">📌 HTML Tables</font></h2>
+          <font size="4" style="line-height:1.5;">
+          <p align="justify">
+            <b>Definition:</b> Tables organize data in rows and columns.
+          </p>
+          <p align="justify">
+            <b>Basic Tags:</b>
+            <ul>
+              <li>&lt;table&gt; → Container</li>
+              <li>&lt;tr&gt; → Row</li>
+              <li>&lt;td&gt; → Cell (data)</li>
+              <li>&lt;th&gt; → Header cell (bold, semantic)</li>
+              <li>&lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt; → Segmentation</li>
+            </ul>
+          </p>
+          <p align="justify">
+            <b>Advanced Features:</b> <br>
+            <ul>
+              <li><b>colspan:</b> Merge cells horizontally.</li>
+              <li><b>rowspan:</b> Merge cells vertically.</li>
+            </ul>
+          </p>
+          <h3 align="center">✅ Example of Simple Table</h3>
+          <table border="1" cellpadding="8" align="center" width="70%">
+            <tr bgcolor="lightyellow">
+              <th>Item</th>
+              <th>Quantity</th>
+              <th>Price</th>
+            </tr>
+            <tr>
+              <td>Apples</td>
+              <td>2 kg</td>
+              <td>₹200</td>
+            </tr>
+            <tr>
+              <td>Milk</td>
+              <td>1 litre</td>
+              <td>₹50</td>
+            </tr>
+          </table>
+          <br>
+
+          <h3 align="center">✅ Example of Complex Table (rowspan & colspan)</h3>
+          <table border="1" cellpadding="8" align="center" width="80%">
+            <tr bgcolor="lightyellow">
+              <th rowspan="2">Student</th>
+              <th colspan="2">Marks</th>
+            </tr>
+            <tr bgcolor="lightyellow">
+              <th>Math</th>
+              <th>Science</th>
+            </tr>
+            <tr>
+              <td>Alice</td>
+              <td>90</td>
+              <td>85</td>
+            </tr>
+            <tr>
+              <td>Bob</td>
+              <td>78</td>
+              <td>92</td>
+            </tr>
+          </table>
+          </font>
+        </td>
+      </tr>
+    </table>
+  </center>
+  <br>
+
+  <!-- Block 3: Key Insights -->
+  <center>
+    <table border="1" cellpadding="15" bgcolor="lightcoral" width="90%">
+      <tr>
+        <td>
+          <h2 align="center"><font color="darkred">📌 Key Insights</font></h2>
+          <font size="4" style="line-height:1.5;">
+          <ul>
+            <li>Nested lists & tables allow hierarchical and organized data presentation.</li>
+            <li>Semantic HTML improves accessibility, readability, and SEO.</li>
+            <li>Plan rows/columns & nesting levels before building complex structures.</li>
+            <li>Practice is key: Build examples to strengthen understanding.</li>
+          </ul>
+          </font>
+        </td>
+      </tr>
+    </table>
+  </center>
+  <br>
+
+<!-- Footer Navigation -->
+  <hr color="orange" size="4">
+  <center>
+    <p>
+      <a href="htmlbasics.html"><font color="blue" size="4">⬅ Previous</font></a> | 
+      <a href="filepath.html"><font color="green" size="4">Next ➡</font></a>
+    </p>
+    <p><font color="darkred" size="3">© 2025 Gargi Sahu | Made with ❤️ using only HTML</font></p>
+  </center>
+
+
+</body>
+</html>

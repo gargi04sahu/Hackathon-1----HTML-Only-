@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Networking - Gargi's Website</title>
+</head>
+<body bgcolor="white" text="black">
+<font style="line-height:1.5;">
+  <!-- Moving Header -->
+  <marquee behavior="alternate" scrollamount="6">
+    <font color="blue" size="6" face="Verdana">🌐 How Does the Internet Work?</font>
+  </marquee>
+  <hr color="orange" size="4">
+
+ 
+
+  <hr color="orange" size="4">
+
+
+<center>
+<table border="1" cellpadding="15" width="90%">
+    <tr>
+        <td align="center" width="20%" bgcolor="lightblue">
+            <a href="index.html" style="text-decoration:none; color:black;">Home</a>
+        </td>
+        <td align="center" width="20%" bgcolor="lightgreen">
+            <a href="htmlbasics.html" style="text-decoration:none; color:black;">HTML Basics</a>
+        </td>
+        <td align="center" width="20%" bgcolor="lightyellow">
+            <a href="filepath.html" style="text-decoration:none; color:black;">HTML File Path</a>
+        </td>
+        <td align="center" width="20%" bgcolor="lightcoral">
+            <a href="forms.html" style="text-decoration:none; color:black;">HTML Forms</a>
+        </td>
+        <td align="center" width="20%" bgcolor="lightblue">
+            <a href="media.html" style="text-decoration:none; color:black;">HTML Media</a>
+        </td>
+    </tr>
+</table>
+</center>
+<br>
+
+  <!-- Section: Principle 1 -->
+  <center>
+    <table border="1" cellpadding="15" bgcolor="lightpink" width="90%">
+      <tr>
+        <td>
+          <h2><font color="red">Principle 1: The Need to Share Information</font></h2>
+          <ul>
+            <li>The core problem of networking is transferring information from one computer to another that isn't nearby.
+</li>
+<li>The most basic solution is to physically carry the data, like on a USB stick, but this is inefficient and slow.
+</li>
+<li>A better solution is to establish a direct electronic connection between the two computers using a cable (e.g., ethernet or fiber optic).
+</li>
+<li>This physical connection allows for the transmission of data as electrical signals or pulses of light.
+</li> 
+<li>These signals are interpreted using a simple code (e.g., high voltage = 1, low voltage = 0), which enables the transfer of bits (1s and 0s). This is the simplest form of a network.
+</li>        
+  </ul>
+
+   <center> <img src="images/8.png" alt="Description of image" width="400" height="250"></center>
+
+        </td>
+      </tr>
+    </table>
+  </center>
+  <br>
+
+  <!-- Section: Principle 2 -->
+  <center>
+    <table border="1" cellpadding="15" bgcolor="lightblue" width="90%">
+      <tr>
+        <td>
+          <h2><font color="darkblue">Principle 2: The Problem of Scale</font></h2>
+          <ul>
+            <li>Direct connections don't scale. Connecting every computer directly to every other computer with a separate cable becomes unmanageable and physically impossible as the number of computers grows. For example, connecting 100 computers would require 4,950 cables.</li>
+<li>The solution is a central device. Instead of direct connections, all computers can connect to a single central device, known as a Switch.</li>
+<li>The Switch acts as a smart traffic cop. When a computer sends a message, it goes to the switch, and the switch intelligently forwards the message only to the intended recipient, rather than broadcasting it to everyone.</li>
+<li>This model creates a Local Network, enabling efficient communication among a group of computers in close proximity, such as in an office or home.</li>        
+  </ul>
+
+</td>
+      </tr>
+    </table>
+  </center>
+  <br>
+
+  <!-- Section: Principle 3 -->
+  <center>
+    <table border="1" cellpadding="15" bgcolor="lightgreen" width="90%">
+      <tr>
+        <td>
+          <h2><font color="green">Principle 3: Connecting Networks</font></h2>
+          <ul>
+            <li>Connecting networks presents the same scaling problem as connecting individual computers. Just like you can't run a wire from every computer to every other computer, you can't run a wire from every computer in one office to every computer in another office across town.</li>
+<li>The solution is to connect the networks themselves. A special device, a Router, is used to link two or more networks together. Its sole purpose is to "route" messages between them.</li>
+<li>Routers create a "network of networks." By connecting routers from different local networks, we can create a vast, interconnected web. This is the fundamental principle of the Internet.</li>
+<li>The Internet is not a single giant network. It's a collection of millions of separate, local networks (both public and private) that are all connected and communicate with each other through these routing devices.</li>        
+  </ul>
+
+ <center> <img src="images/10.JPG" alt="Description of image" width="400" height="250"></center>
+
+        </td>
+      </tr>
+    </table>
+  </center>
+  <br>
+
+  <!-- Section: Principle 4 -->
+  <center>
+    <table border="1" cellpadding="15" bgcolor="lightyellow" width="90%">
+      <tr>
+        <td>
+          <h2><font color="orange">Principle 4: Addressing</font></h2>
+          <ul>
+            <li>The Problem of Addressing: With millions of devices connected, a system is needed to uniquely identify each one, much like the postal service uses a unique street address for every house.</li>
+<li>The Solution: IP Addresses: An IP Address (Internet Protocol Address) is a unique numerical label assigned to every device on a network. An example is 192.168.175.130</li>
+<li>How Routers Use IP Addresses: When a router receives a message, it examines the destination IP address. Based on this address, the router determines the most efficient next step, or "hop," to send the message, moving it closer to its final destination. Routers don't need to know the entire path from start to finish; they just need to know the best next step to route the message correctly.</li>        
+  </ul>
+     <center> <img src="images/7.png" alt="Description of image" width="400" height="250"></center>
+
+</td>
+      </tr>
+    </table>
+  </center>
+  <br>
+
+  <!-- Section: Principle 5 -->
+  <center>
+    <table border="1" cellpadding="15" bgcolor="lightpink" width="90%">
+      <tr>
+        <td>
+          <h2><font color="red">Principle 5: Reliability & Fairness</font></h2>
+          <ul>
+            <li>Problem with sending large files whole: Sending a large file all at once is both inefficient and unreliable. It would monopolize the network connection and if any part of the data is corrupted, the entire file is ruined, requiring a complete restart.</li>
+<li>The solution: Packets: The logical solution is to break down a large file into many smaller, numbered pieces called packets.</li>
+<li>What's in a packet? Each packet is like a tiny envelope containing a small piece of the data, the destination and sender's IP addresses, and a number for reassembly.</li>
+<li>How packets work: Packets can travel independently across the internet, even taking different routes. The receiving computer collects all the packets, requests any that are missing, and then reassembles them in the correct order to recreate the original file.</li>        
+  <li>The system is a protocol: The entire set of rules for addressing, breaking down, sending, and reassembling data is called a protocol. The most widely used one on the internet is TCP/IP (Transmission Control Protocol / Internet Protocol).</li>
+
+</ul>
+</td>
+      </tr>
+    </table>
+  </center>
+  <br>
+
+  <!-- 📌 Summary Table -->
+<br><br>
+<center>
+    <h2><font color="red">Summary from First Principles</font></h2>
+<table border="3" cellpadding="10" cellspacing="0" width="90%" bgcolor="white">
+  <tr bgcolor="lightblue">
+    <th><font face="Arial" size="4" color="darkblue">Problem</font></th>
+    <th><font face="Arial" size="4" color="darkblue">Solution</font></th>
+  </tr>
+  <tr bgcolor="#f9f9f9">
+    <td><font face="Verdana" size="3">Share data between two computers</font></td>
+    <td><font face="Verdana" size="3"><b>Direct Physical Link</b></font></td>
+  </tr>
+  <tr bgcolor="#fff0e6">
+    <td><font face="Verdana" size="3">Connect many computers efficiently</font></td>
+    <td><font face="Verdana" size="3"><b>Local Network</b> with a central switch</font></td>
+  </tr>
+  <tr bgcolor="#f9f9f9">
+    <td><font face="Verdana" size="3">Connect many networks efficiently</font></td>
+    <td><font face="Verdana" size="3"><b>Internetwork</b> connected by <b>routers</b></font></td>
+  </tr>
+  <tr bgcolor="#fff0e6">
+    <td><font face="Verdana" size="3">Find a specific computer in this massive web</font></td>
+    <td><font face="Verdana" size="3">A universal <b>IP Address</b> for every device</font></td>
+  </tr>
+  <tr bgcolor="#f9f9f9">
+    <td><font face="Verdana" size="3">Send data reliably and fairly without errors</font></td>
+    <td><font face="Verdana" size="3">A set of rules <b>(TCP/IP)</b> to break data into small, addressed <b>packets</b></font></td>
+  </tr>
+</table>
+</center>
+<br><br>
+<!-- 📌 End Summary Table -->
+
+
+  <!-- Section: IP Addresses -->
+  <center>
+    <table border="1" cellpadding="15" bgcolor="lightblue" width="90%">
+      <tr>
+        <td>
+          <h2><font color="darkblue">IP Addresses (IPv4 & IPv6)</font></h2>
+          <ul>
+            <li>Structure: An IPv4 address is a 32-bit number. To make it human-readable, it's divided into four sections of 8 bits each, with each section written as a decimal number from 0 to 255 (e.g., 192.175.168.130).</li>
+<li>The Problem: The main issue with IPv4 is the limited number of addresses. A 32-bit system allows for a maximum of 2 pow(32), or approximately 4.3 billion unique addresses.</li>
+<li>The Reason for Scarcity: While 4.3 billion seemed like a huge number initially, the rapid growth of the internet and the proliferation of connected devices (laptops, smartphones, smart home devices, etc.) have led to a critical shortage of available IP addresses. This scarcity is the primary reason behind the concepts of public and private IPs.</li>
+
+</ul>
+     <center> <img src="images/6.png" alt="Description of image" width="400" height="250"></center>
+</td>
+      </tr>
+    </table>
+  </center>
+  <br>
+
+
+<!-- 🌐 Public IP Address -->
+<br>
+<center>
+<table border="2" cellpadding="15" cellspacing="0" width="90%" bgcolor="#f9fff9">
+  <tr bgcolor="lightgreen">
+    <td>
+      <h2><font color="darkgreen" face="Arial">🌐 Public IP Address</font></h2>
+      <p><font face="Verdana" size="3">
+      A Public IP address is your <b>global, unique address on the internet</b>.
+      </font></p>
+
+      <ul>
+        <li><b>Analogy:</b> Company’s main, public phone number.</li>
+        <li><b>Uniqueness:</b> Must be <b>globally unique</b>. No two devices can share it at the same time.</li>
+        <li><b>Purpose:</b> Reachable from anywhere in the world. Used by servers and online services.</li>
+        <li><b>Assignment:</b> Given by your <b>ISP</b> (Airtel, Jio, AT&T, Comcast, etc.).</li>
+        <li><b>Who has one?</b> Home router, Google servers, Netflix servers, etc.</li>
+      </ul>
+
+       </td>
+  </tr>
+</table>
+</center>
+<br>
+
+<!-- 🏠 Private IP Address -->
+<center>
+<table border="2" cellpadding="15" cellspacing="0" width="90%" bgcolor="#f9f9ff">
+  <tr bgcolor="lightblue">
+    <td>
+      <h2><font color="darkblue" face="Arial">🏠 Private IP Address</font></h2>
+      <p><font face="Verdana" size="3">
+      A Private IP address is a <b>local address used only within your own private network</b>.
+      </font></p>
+      <center> <img src="images/5.png" alt="Description of image" width="400" height="250"></center>
+      <ul>
+        <li><b>Analogy:</b> Employee’s private 4-digit extension number.</li>
+        <li><b>Uniqueness:</b> Unique only inside your <b>local network</b>. Same IP can exist in different networks.</li>
+        <li><b>Purpose:</b> Lets devices communicate locally (printer, Chromecast, smart TV, etc.).</li>
+        <li><b>Assignment:</b> Assigned by your <b>router</b>.</li>
+        <li><b>Reserved Ranges:</b> 
+          <ul>
+            <li>10.0.0.0 – 10.255.255.255</li>
+            <li>172.16.0.0 – 172.31.255.255</li>
+            <li>192.168.0.0 – 192.168.255.255</li>
+          </ul>
+        </li>
+      </ul>
+
+ 
+    </td>
+  </tr>
+</table>
+</center>
+<br>
+
+<!-- 🔢 IPv6 -->
+<center>
+<table border="2" cellpadding="15" cellspacing="0" width="90%" bgcolor="#fff9f9">
+  <tr bgcolor="mistyrose">
+    <td>
+      <h2><font color="maroon" face="Arial">🔢 IPv6 (Internet Protocol v6)</font></h2>
+      <p><font face="Verdana" size="3">
+      IPv6 is the <b>next generation Internet Protocol</b> to solve IPv4 address exhaustion.  
+      </font></p>
+
+      <ul>
+        <li><b>IPv4:</b> 32-bit (~4.3 billion addresses)</li>
+        <li><b>IPv6:</b> 128-bit (~340 undecillion addresses)</li>
+      </ul>
+
+      <p><b>Example IPv6 Address:</b></p>
+      <blockquote>
+        <font face="Courier New" size="3" color="darkred">
+        2001:0db8:85a3:0000:0000:8a2e:0370:7334
+        </font>
+      </blockquote>
+
+      <p>🧩 Format:</p>
+      <ul>
+        <li>8 groups of 4 hexadecimal characters</li>
+        <li>Groups separated by colons <b>:</b></li>
+      </ul>
+
+      
+ <center> <img src="images/4.png" alt="Description of image" width="400" height="250"></center>
+
+    </td>
+  </tr>
+</table>
+</center>
+<br>
+
+
+  
+  <!-- Section: MAC Address -->
+  <center>
+    <table border="1" cellpadding="15" bgcolor="lightgreen" width="90%">
+      <tr>
+        <td>
+          <h2><font color="green">MAC Address</font></h2>
+         <p>
+            A MAC (Media Access Control) address is a unique, permanent identifier assigned to every network-capable device. It is a 48-bit number, typically written as 12 hexadecimal digits. Unlike an IP address which can change, a MAC address is a "physical address" that is burned into the device's network hardware during manufacturing. It is primarily used for communication within a local network to ensure data packets are sent to the correct device.
+         </p><br>
+
+         
+ <center> <img src="images/3.png" alt="Description of image" width="400" height="250"></center>
+
+<h3><font color="red">How to Find Your MAC Address:</font></h3>
+<h4><font color="purple">On Windows</font></h4>
+<p>You can find your MAC address using the command prompt.</p>
+<ul>
+    <li>Open the Command Prompt by pressing Win + R, typing cmd, and hitting Enter.</li>
+    <li>In the black window, type ipconfig /all and press Enter.</li>
+    <li>Look for the "Physical Address" listed for your network adapter (e.g., Ethernet or Wi-Fi). This is your MAC address. You can also use the getmac /v command for a more focused list.</li>
+</ul>
+
+<h4><font color="purple">On Windows</font></h4>
+<p>To find your MAC address on a Mac, you can use the Terminal.</p>
+<ul>
+    <li>Open Spotlight Search by pressing Cmd + Space.</li>
+    <li>Type Terminal and press Enter.</li>
+    <li>In the Terminal window, type ifconfig and press Enter.</li>
+   <li>Look for the ether entry next to your network interface (e.g., en0 for Ethernet or en1 for Wi-Fi). The address listed is your MAC address.</li
+</ul>
+
+
+</td>
+      </tr>
+    </table>
+  </center>
+  <br>
+
+  <!-- Section: Port Numbers -->
+  <center>
+    <table border="1" cellpadding="15" bgcolor="lightyellow" width="90%">
+      <tr>
+        <td>
+          <h2><font color="orange">Port Numbers</font></h2>
+          <ul>
+            <li><b>Definition:</b> Port numbers are numerical identifiers used in computer networking to specify a particular application or service running on a device. They work with an IP address to ensure that network traffic is sent to the correct application, not just the correct computer.</li>
+<li><b>Structure and Range:</b> A port number is a 16-bit unsigned integer.
+    <ul>
+        <li>
+            16-bit means it's represented by 16 binary digits.
+        </li>
+        <li>
+            Unsigned means it can only be a positive number. </li>
+        <li>
+            The total number of possible ports is 2 pow(16), which gives a range from 0 to 65,535, for a total of 65,536 possible port numbers.
+        </li>
+    </ul>
+</li>
+<li><b>Examples:</b> Some common applications have standard port numbers. For example, HTTP (used for web browsing) uses port 80, and HTTPS (secure web browsing) uses port 443.</li>
+
+</ul>
+
+ <center> <img src="images/2.JPG" alt="Description of image" width="400" height="250"></center>
+</td>
+      </tr>
+    </table>
+  </center>
+  <br>
+
+<center>
+  <table border="1" cellpadding="15" bgcolor="cyan" width="90%">
+    <tr>
+      <td>
+        <h2><font color="brown">The Practical Format: The Three Categories</font></h2>
+        <p>To prevent chaos, the internet authorities (IANA) have divided the 65,536 available ports into three categories. This is the most practical format for you as a developer to understand.</p>
+
+        <!-- Well-Known Ports -->
+        <h3><font color="red">1. Well-Known Ports (Range: 0 - 1023)</font></h3>
+        <ul>
+          <li>These are the VIPs of the port world. They are reserved for the most common and standardized internet services.</li>
+          <li><b>Controlled By:</b> Strictly managed by IANA.</li>
+          <li><b>Privileges:</b> Need administrator/root privileges on most OS.</li>
+          <li><b>Key Examples:</b> 
+            <ul>
+              <li>21: FTP</li>
+              <li>22: SSH</li>
+              <li>25: SMTP</li>
+              <li>53: DNS</li>
+              <li>80: HTTP</li>
+              <li>443: HTTPS</li>
+            </ul>
+          </li>
+        </ul>
+
+        <!-- Registered Ports -->
+        <h3><font color="blue">2. Registered Ports (Range: 1024 - 49151)</font></h3>
+        <ul>
+          <li>These are for specific applications/services, not as universal as the “well-known” ones.</li>
+          <li><b>Controlled By:</b> Less strict, can be requested from IANA.</li>
+          <li><b>Privileges:</b> No admin rights needed, available in user space.</li>
+          <li><b>Key Examples:</b>
+            <ul>
+              <li>3000: React/Node.js servers</li>
+              <li>3306: MySQL</li>
+              <li>5432: PostgreSQL</li>
+              <li>27017: MongoDB</li>
+              <li>8080: Alternative web server</li>
+            </ul>
+          </li>
+        </ul>
+
+        <!-- Dynamic Ports -->
+        <h3><font color="green">3. Dynamic / Private / Ephemeral Ports (Range: 49152 - 65535)</font></h3>
+        <ul>
+          <li>Not meant for public-facing servers. Used temporarily by clients.</li>
+          <li><b>Controlled By:</b> No one. Temporary/private use only.</li>
+          <li><b>Purpose:</b> When your browser connects to a server (e.g., google.com:443), your OS assigns a random unused port from this range for that session.</li>
+          <li><b>Key Takeaway:</b> Servers are never configured on these ports; they’re used automatically by the client side.</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+</center>
+<br>
+
+
+
+  <!-- Section: DNS -->
+  <center>
+  <table border="1" cellpadding="15" bgcolor="lightcyan" width="90%">
+    <tr>
+      <td>
+        <h2><font color="darkblue">DNS (Domain Name System)</font></h2>
+        <p>DNS is the global, distributed system that translates the human-friendly domain names into the computer-friendly IP addresses. Without it, you'd have to memorize hundreds of IP addresses to browse the web.</p>
+
+ <center> <img src="images/1.JPG" alt="Description of image" width="400" height="250"></center>
+
+        <!-- Step 1 -->
+        <h3><font color="red">Step 1: Checking the Local Cache (Do I already know this?)</font></h3>
+        <ul>
+          <li>Before your computer does any work, it checks if it already has the answer.</li>
+          <li><b>Browser Cache:</b> Stores recently visited websites.</li>
+          <li><b>OS Cache:</b> If not in browser, checks your operating system cache.</li>
+          <li><b>Router Cache:</b> Some routers maintain their own DNS cache.</li>
+          <li>If found, the process stops here, and the browser instantly connects.</li>
+        </ul>
+
+        <!-- Step 2 -->
+        <h3><font color="green">Step 2: The Recursive Resolver (Asking for Help)</font></h3>
+        <ul>
+          <li>If not found in local caches, the computer queries a <b>Recursive DNS Resolver</b>.</li>
+          <li><b>Who is this?</b> Usually provided by your ISP, or public ones like Google (8.8.8.8) or Cloudflare (1.1.1.1).</li>
+          <li><b>Recursive means:</b> It promises to do all the work to find the final answer.</li>
+        </ul>
+
+        <!-- Step 3 -->
+        <h3><font color="purple">Step 3: The Hierarchical Search (The Global Phonebook)</font></h3>
+        <ul>
+          <li>The resolver navigates the global DNS system in steps:</li>
+          <li><b>Root Servers:</b> Direct the query to the correct TLD (like .com).</li>
+          <li><b>TLD Servers:</b> Point to the authoritative servers of a specific domain (like google.com).</li>
+          <li><b>Authoritative Server:</b> The final source of truth. It returns the IP address for the requested domain.</li>
+          <li>Example: "The IP address for www.google.com is <b>142.250.72.206</b>".</li>
+        </ul>
+
+        <!-- Step 4 -->
+        <h3><font color="brown">Step 4: The Journey Back</font></h3>
+        <ul>
+          <li>The Authoritative Server sends the IP back to the Recursive Resolver.</li>
+          <li>The Resolver caches the result (for TTL period) for faster responses next time.</li>
+          <li>The Resolver sends the IP to your OS, which passes it to your browser.</li>
+        </ul>
+
+        <!-- Step 5 -->
+        <h3><font color="darkred">Step 5: The Final Connection</font></h3>
+        <ul>
+          <li>The browser now has the IP and opens a direct connection on port 443 (HTTPS).</li>
+          <li>It requests: "Please send me the webpage for www.google.com."</li>
+          <li>The DNS process is now complete.</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+</center>
+<br>
+
+  <br>
+
+  <!-- Footer Navigation -->
+  <hr color="orange" size="4">
+  <center>
+    <p>
+      <a href="index.html"><font color="blue" size="4">⬅ Previous</font></a> | 
+      <a href="htmlbasics.html"><font color="green" size="4">Next ➡</font></a>
+    </p>
+    <p><font color="darkred" size="3">© 2025 Gargi Sahu | Made with ❤️ using only HTML</font></p>
+  </center>
+</font>
+</body>
+</html>
